@@ -1,0 +1,55 @@
+{
+  "name": "@tcbs/data-realm",
+  "version": "0.1.0",
+  "description": "Realm adapter package implementing @tcbs/core contracts.",
+  "keywords": [
+    "tcbs",
+    "realm",
+    "adapter",
+    "react-native",
+    "offline"
+  ],
+  "license": "MIT",
+  "author": "TechCraft By Subrata <subraatakumar@gmail.com>",
+  "homepage": "https://tcbscli.subraatakumar.com",
+  "bugs": {
+    "url": "https://github.com/TechCraft-By-Subrata/tcbs-monorepo/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/TechCraft-By-Subrata/tcbs-monorepo.git"
+  },
+  "main": "lib/index.js",
+  "types": "lib/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/index.d.ts",
+      "default": "./lib/index.js"
+    }
+  },
+  "sideEffects": false,
+  "files": [
+    "lib/",
+    "src/",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf lib",
+    "test": "echo \"No tests configured yet\""
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "peerDependencies": {
+    "@tcbs/core": "^0.1.0",
+    "realm": "^12.14.0"
+  },
+  "devDependencies": {
+    "@tcbs/core": "^0.1.0",
+    "typescript": "^5.6.3"
+  }
+}
